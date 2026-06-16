@@ -1,0 +1,4 @@
+backend/target/
+client-concurrent/target/
+frontend/node_modules/
+frontend/dist/
