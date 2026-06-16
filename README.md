@@ -21,7 +21,8 @@ Donde tal como se menciona en el enunciado del parcial, este debe simular la cre
 Ademas de esto, se solicito el desarrollo del frontend haciendo uso de react, para lo cual estaremos usando react y css para lograr un frontend Visiblemente estable e intuitivo que permita al usuario saber como usar el sistema y sea funcional para demostrar correctamente el desarrollo de lo hacho durante la actividad, en este caso se compondra de dos secciones
 
 La primera, una seccion donde el usuario genera su turno y la segunda donde se hace el llamado del turno para posteriormente mostrarlo en pantalla
-![alt text](image-3.png)
+<img width="739" height="392" alt="image" src="https://github.com/user-attachments/assets/7e2fc086-175c-4078-97db-671001ef8475" />
+
 
 
 Video de funcionamiento del proyecto:
@@ -32,4 +33,5 @@ Video de funcionamiento del proyecto:
 
 
 Commits del repositorio anterior
-![alt text](image-4.png)
+<img width="1029" height="361" alt="image" src="https://github.com/user-attachments/assets/e3090bf2-2551-4c6e-85bb-efdd1ee66168" />
+
